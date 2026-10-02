@@ -1,5 +1,5 @@
 .venv/
 bikevenv/
 *.pkl
-#/Raw Data/*
+/Raw Data/*
 /Deploy/*
