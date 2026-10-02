@@ -1,2 +1,0 @@
-version,device name,recording epoch time,recording time,recording timezone,platform,appVersion,device id,sensors,sampleRateMs,standardisation,platform version
-3,SM-S911B,1789738313479,2026-09-18_13-31-53,Europe/Amsterdam,android,1.65,02576c96-bd6c-4952-9997-7ea08d6c1dbd,Accelerometer|Gravity|Gyroscope|Location|Annotation|TotalAcceleration|GyroscopeUncalibrated|AccelerometerUncalibrated,10|10|10|0||10|10|10,true,36
