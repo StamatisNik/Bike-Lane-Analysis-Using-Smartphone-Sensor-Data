@@ -1,0 +1,2 @@
+version,device name,recording epoch time,recording time,recording timezone,platform,appVersion,device id,sensors,sampleRateMs,standardisation,platform version
+3,2312DRA50G,1790959722757,2026-10-02_16-48-42,Europe/Amsterdam,android,1.67,301088ea-018e-4640-bfeb-e22163b66fa5,Accelerometer|Gravity|Gyroscope|Annotation|TotalAcceleration|GyroscopeUncalibrated|AccelerometerUncalibrated,10|10|10||10|10|10,true,36
