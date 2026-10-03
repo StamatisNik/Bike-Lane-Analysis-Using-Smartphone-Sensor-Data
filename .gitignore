@@ -2,4 +2,4 @@
 bikevenv/
 *.pkl
 /Raw Data/*
-/Deploy/*
+#/Deploy/*
