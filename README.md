@@ -22,7 +22,7 @@ This project implements a data analytics pipeline to assess bicycle lane quality
 
 Follow these steps to set up the environment and run the notebook on your PC:
 
-### 1: Clone Repository or Extract the ZIP
+### 1: Extract the ZIP
 Ensure that the submission archive or repository is extracted to your local system with the following directory layout:
 ```text
 group21_HAR_submission/
