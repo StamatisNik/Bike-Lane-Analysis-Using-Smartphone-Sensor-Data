@@ -45,7 +45,7 @@ group21_HAR_submission/
 ```
 
 ### 2: Create a Virtual Environment
-Note: You will need Python 3.14 (or 3.10+) installed to run this step as per expectation:
+Note: You will need Python 3.12 (or 3.10+) installed to run this step as per expectation:
 
 * **On Windows (CMD):**
   ```cmd
@@ -74,6 +74,37 @@ python -m ipykernel install --user --name=bikevenv --display-name="Python (bikev
 
 Alternatively, you can select the `bikevenv` kernel while running the notebook in Visual Studio Code.
 
+### 3: Download the Deployment Dataset from Canvas
+The later sections of the notebook use the Deployment dataset from Canvas to test the models. In order to run the notebook without failures, please:
+1. Download the Deployment dataset ZIP from Canvas.
+2. Extract the `DeploymentData` folder to the workspace root directory.
+
+At the end of this step, your workspace should look like this:
+
+```text
+group21_HAR_submission/
+├── group21.ipynb
+├── README.md
+├── requirements.txt
+├── DeploymentData/
+│  ├── Accelerometer.csv
+│  ├── Gyroscope.csv
+│  └── Gravity.csv
+└── data/
+   ├── Bumpy_1/ ... Bumpy_12/
+   │   ├── Accelerometer.csv
+   │   ├── Gyroscope.csv
+   │   └── Gravity.csv
+   ├── Smooth_1/ ... Smooth_10/
+   │   ├── Accelerometer.csv
+   │   ├── Gyroscope.csv
+   │   └── Gravity.csv
+   └── Normal_ride_1/ ... Normal_ride_12/
+       ├── Accelerometer.csv
+       ├── Gyroscope.csv
+       └── Gravity.csv
+```
+
 ### 4: Run the Notebook
 1. Launch Visual Studio Code and launch [`group21.ipynb`](group21.ipynb).
 2. Select the **Python (bikevenv)** kernel, and execute:
@@ -88,7 +119,7 @@ Alternatively, you can select the `bikevenv` kernel while running the notebook i
 The code in [`group21.ipynb`](group21.ipynb) has been developed and tested in an isolated Python environment.
 
 ### Python Version
-* **Python 3.14.7** (compatible with Python 3.10+)
+* **Python 3.12.10** (compatible with Python 3.10+)
 
 ### Required Packages and Versions
 | Package | Version | Purpose |
