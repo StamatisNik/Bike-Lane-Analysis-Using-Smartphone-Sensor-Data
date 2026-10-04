@@ -155,7 +155,7 @@ The dataset was collected by Group 21, using the free **Sensor Logger** mobile a
     > Smartphone firmly tethered to the rear carrier of the cycle, facing upwards.
 
 
-    > ![Orientation Schematic for Data Collection](./figures/image.png)
+    > ![Orientation Schematic for Data Collection](./figures/phone_orientation.png)
 
     > **Motivation for this choice:** Captures true vibrations and jerks directly from cycle, without additional dampening / movement if the phone was placed elsewhere or attached to cyclist.
   - A **gravity projection step** is included in pre-processing to handle any device tilt across trials.
